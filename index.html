@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uk" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical CRM Showcase — Лабораторна робота 13</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col justify-between">
+
+    <!-- Header -->
+    <header class="border-b border-slate-900 bg-slate-950/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center font-bold text-white shadow-lg shadow-indigo-600/30">M</span>
+                <span class="font-bold text-lg tracking-tight bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">MedCRM Cloud</span>
+            </div>
+            <div class="flex items-center gap-4 text-sm text-slate-400">
+                <span>Виконавець: <strong class="text-slate-200">Іпатов Б.С.</strong></span>
+                <span class="px-2 py-1 bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 rounded-md font-semibold text-xs uppercase">Лаб 13</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-4xl mx-auto px-6 py-16 flex-grow flex flex-col justify-center items-center text-center">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 rounded-full text-xs font-semibold uppercase tracking-wider mb-6 animate-pulse">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            Успішно розгорнуто в хмарі Render
+        </div>
+
+        <!-- Heading -->
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-6 bg-gradient-to-b from-white to-slate-400 bg-clip-text text-transparent">
+            Медична CRM-система нового покоління
+        </h1>
+
+        <!-- Subheading -->
+        <p class="text-lg text-slate-400 max-w-2xl mb-12 leading-relaxed">
+            Цей лендінг розгорнуто в рамках виконання лабораторної роботи №13 з дисципліни «Веб-технології та дизайн». Додаток демонструє інтеграцію з хмарним хостингом Render та використання сучасного стеку технологій.
+        </p>
+
+        <!-- Stats Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 w-full max-w-3xl mb-12">
+            <div class="bg-slate-900/50 border border-slate-800/80 p-6 rounded-2xl backdrop-blur">
+                <div class="text-3xl font-bold text-indigo-400 mb-1">99.9%</div>
+                <div class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Uptime гарантовано</div>
+            </div>
+            <div class="bg-slate-900/50 border border-slate-800/80 p-6 rounded-2xl backdrop-blur">
+                <div class="text-3xl font-bold text-purple-400 mb-1">Render</div>
+                <div class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Хмарна платформа</div>
+            </div>
+            <div class="bg-slate-900/50 border border-slate-800/80 p-6 rounded-2xl backdrop-blur">
+                <div class="text-3xl font-bold text-emerald-400 mb-1">CI / CD</div>
+                <div class="text-xs uppercase tracking-wider text-slate-500 font-semibold">Авто-деплой з GitHub</div>
+            </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4">
+            <a href="https://github.com" target="_blank" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded-xl shadow-lg shadow-indigo-600/20 transition flex items-center justify-center gap-2">
+                Переглянути Репозиторій
+            </a>
+            <div class="px-6 py-3 bg-slate-900 border border-slate-800 text-slate-300 font-semibold rounded-xl transition cursor-default">
+                Група АІ-243 • Варіант 13
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-900 py-6 text-center text-slate-500 text-xs">
+        <p>&copy; 2026 Лабораторна робота №13. Виконав: Іпатов Б.С., група АІ-243. Всі права захищено.</p>
+    </footer>
+
+</body>
+</html>
